@@ -65,7 +65,7 @@ Bütün geçmelerde her yanda 0,13 mm boşluk vardır, ağızlar pahlıdır.
 |---|---|---|
 | Paletler, alt tekneye yandan | arkada D, önde dikdörtgen | 4,5 mm |
 | Üst gövde, alt tekneye üstten | arkada D, önde dikdörtgen | 4,5 mm |
-| Etekler, üst gövdeye yandan | D ve dikdörtgen, solda ve sağda ters sırada | 3 mm |
+| Etekler, üst gövdeye yandan | arkada D, önde 7 mm aşağıda dikdörtgen | 3 mm |
 | Kule, gövdeye üstten | yuvarlak mil (döner, 360°) | 4,5 mm |
 | Namlu, kuleye eğik üstten | dikdörtgen | 4 mm |
 | Kamera ve radar başlığı, kuleye üstten | yuvarlak (döner) | 4 mm |
@@ -76,9 +76,11 @@ Bütün geçmelerde her yanda 0,13 mm boşluk vardır, ağızlar pahlıdır.
 
 Her adımda, o an takılı parçalarla takma yolu boyunca kesişim olmadığı betikle ölçüldü.
 
+Yapıştırılacaklar: paletler, üst gövde, etekler ve namlu pimleri. Yapıştırılmayacaklar: kule ve radar/kamera başlığı (dönerler), stand.
+
 1. Sol ve sağ paleti alt tekneye yandan takın. D pim arkada kalır.
 2. Üst gövdeyi alt teknenin pimlerine üstten oturtun.
-3. Etekleri yanlardan bastırın. Sol ve sağ birbirinin yerine girmez.
+3. Etekleri yanlardan bastırın. Sol ve sağ birbirinin yerine girmez, etek ters de oturmaz.
 4. Kuleyi milin üstüne koyun.
 5. Namluyu kuledeki beşiğe, yüzeye dik (yukarı ve biraz geriye) indirin.
 6. Radar ve kamera başlığını kulenin arkasındaki pime oturtun.

@@ -370,11 +370,11 @@ etek -= union(oyma)
 etekler, etek_renk = {}, {}
 D_ET, K_ET = d_sect(1.8, 1.2), r_sect(4.4, 3.0)
 for ad, s in (("etek_sol", 1), ("etek_sag", -1)):
-    xa, xb = (30.0, 96.0) if s > 0 else (96.0, 30.0)                      # sol ve sag karismasin
     m = ayna(etek, s)
-    for xx, sec, adk in ((xa, D_ET, "D pim"), (xb, K_ET, "dikdortgen pim")):
-        def don(k, y0, xx=xx, s=s):
-            return ayna(k.rotate([90, 0, 0]).translate([xx, y0, 33.0]), s)
+    # pim yukseklikleri farkli: etek ters, ters yuz ya da karsi tarafa takilamaz
+    for xx, zz, sec, adk in ((30.0, 33.0, D_ET, "D pim"), (96.0, 26.0, K_ET, "dikdortgen pim")):
+        def don(k, y0, xx=xx, zz=zz, s=s):
+            return ayna(k.rotate([90, 0, 0]).translate([xx, y0, zz]), s)
         pin = don(peg(sec, 3.0 + 0.13, 0.4), EY0)
         yuva = don(socket(sec, 3.4), HW)
         J.append(Joint(f"{ad}: {adk}", ad, "ust_govde", pin, yuva, (0, s, 0)))

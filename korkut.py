@@ -62,7 +62,7 @@ def palet():
         ara += CrossSection.square([0.75, 1.5], True).rotate(a).translate(p.tolist())     # bakla arasi
         ar = np.radians(a)
         ic_n = np.array([-np.sin(ar), np.cos(ar)])
-        pim += daire(*(p + ic_n * 1.15).tolist(), 0.42, 12)                               # bakla pimi
+        pim += daire(*(p + ic_n * 0.95).tolist(), 0.42, 12)                               # bakla pimi
         q, b = yer((k + 0.5) * adim)
         oluk = CrossSection.square([1.3, 1.1], True).rotate(b).translate(q.tolist())      # pabuc ortasi
         pabuc.append(c_xz(oluk, ym - 1.3, ym + 1.3))

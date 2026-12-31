@@ -73,7 +73,7 @@ Stand 158 x 98 mm.
 
 ## Printing
 
-0.4 mm nozzle, 0.12 mm layers, 15% infill, no supports. All ten parts sliced in OrcaSlicer with the A1 mini and Ender-3 V3 SE profiles (2 walls) with no errors and no "floating" warnings.
+0.4 mm nozzle, 0.12 mm layers, 15% infill, supports on only for `2_palet_sol`, `3_palet_sag`, off for all other parts ([BASKI.md](BASKI.md)). All ten parts sliced in OrcaSlicer with the A1 mini and Ender-3 V3 SE profiles (2 walls) with no errors and no "floating" warnings.
 Estimated total on the A1 mini is about 9.5 hours and 195 g (stand included).
 
 Socket ceilings, the track body behind the wheels and the lattice openings of the gun beam print as short bridges.
@@ -199,7 +199,7 @@ Stand 158 x 98 mm.
 
 ## Baskı
 
-0,4 mm uç, 0,12 mm katman, %15 dolgu, destek yok. OrcaSlicer ile A1 mini ve Ender-3 V3 SE profillerinde (2 duvar) on parçanın hepsi hata ve "floating" uyarısı olmadan dilimlendi.
+0,4 mm uç, 0,12 mm katman, %15 dolgu, destek yalnız `2_palet_sol`, `3_palet_sag` için açık, diğer parçalarda kapalı ([BASKI.md](BASKI.md)). OrcaSlicer ile A1 mini ve Ender-3 V3 SE profillerinde (2 duvar) on parçanın hepsi hata ve "floating" uyarısı olmadan dilimlendi.
 A1 mini tahmini toplam yaklaşık 9,5 saat ve 195 g (stand dahil).
 
 Yuva tavanları, teker arkasındaki palet gövdesi ve namlu kirişinin kafes gözleri kısa köprülerle basılır.
